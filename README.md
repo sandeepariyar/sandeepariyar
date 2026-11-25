@@ -36,6 +36,17 @@ Design engineer who takes interfaces from concept and Figma to production code: 
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://sandeepariyar.github.io/NORD-LEDGER-Angular21-Banking-Platform/"><img src="https://raw.githubusercontent.com/sandeepariyar/NORD-LEDGER-Angular21-Banking-Platform/main/assets/nord-ledger-cover.svg" alt="NORD LEDGER digital banking concept, illustrative Nordic green dashboard and card design" width="100%"/></a>
+<h3>NORD LEDGER · Angular 21 Banking Experience</h3>
+<p>A working Nordic fintech concept with an Angular 21 interface and a RESTful Worker API. Make fictional transfers, explore transaction history, choose and personalize cards, manage payment controls, and edit customer preferences. The dedicated design-system explorer shares tokens and component foundations with the product.</p>
+<p><strong>Angular 21 · TypeScript · REST API · Design systems · Interaction engineering</strong></p>
+<p><a href="https://sandeepariyar.github.io/NORD-LEDGER-Angular21-Banking-Platform/"><img src="assets/demo-button.svg" alt="Launch NORD LEDGER live banking demo" width="204"/></a></p>
+<p><a href="https://sandeepariyar.github.io/NORD-LEDGER-Angular21-Banking-Platform/"><strong>▶ Try the banking demo</strong></a> · <a href="https://sandeepariyar.github.io/NORD-LEDGER-Angular21-Banking-Platform/design-system/">Interactive design system</a> · <a href="https://github.com/sandeepariyar/NORD-LEDGER-Angular21-Banking-Platform">Source &amp; architecture</a></p>
+<p><sub>All balances, transfers, accounts and cards are fictional. Preview artwork is illustrative. No banking service or real payment is provided.</sub></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>Revontuli · EV rear-seat HMI</h3>
 <a href="https://sandeepariyar.github.io/revontuli-embedded-ui-demo/compare/"><img src="https://raw.githubusercontent.com/sandeepariyar/revontuli-embedded-ui-demo/main/docs/comparison-home.png" alt="Revontuli Home in the original web design and LVGL side by side" width="100%"/></a>
