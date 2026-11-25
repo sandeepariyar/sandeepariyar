@@ -25,6 +25,17 @@ Design engineer who takes interfaces from concept and Figma to production code: 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://fieldtrace-studio.pages.dev/"><img src="https://raw.githubusercontent.com/sandeepariyar/FIELDTRACE-Intelligent-Design-System-Studio/main/assets/preview/fieldtrace-studio-layout.svg" alt="FIELDTRACE intelligent design-system Studio layout illustration, not a browser screenshot" width="100%"/></a>
+<h3>FIELDTRACE · Intelligent Design System Studio</h3>
+<p>An independent, working exploration of how a design system can help engineers make UX decisions. Includes explainable rule-based pattern guidance, live component specimens, semantic light/dark tokens, and a device-to-cloud state lab that keeps test outcome, transfer and data freshness separate.</p>
+<p><strong>Design systems · Interactive web UI · Design tokens · Accessibility · Cross-device UX</strong></p>
+<p><a href="https://fieldtrace-studio.pages.dev/"><img src="assets/demo-button.svg" alt="Launch FIELDTRACE Studio live demo" width="204"/></a></p>
+<p><a href="https://fieldtrace-studio.pages.dev/"><strong>▶ Try the live Studio</strong></a> · <a href="https://github.com/sandeepariyar/FIELDTRACE-Intelligent-Design-System-Studio">Public project showcase</a> · <a href="https://github.com/sandeepariyar/FIELDTRACE-Intelligent-Design-System-Studio/blob/main/BRAND.md">Logo and brand system</a></p>
+<p><sub>Network-operations examples use synthetic data. FIELDTRACE is not affiliated with any device vendor; the application implementation is maintained privately.</sub></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>Revontuli · EV rear-seat HMI</h3>
 <a href="https://sandeepariyar.github.io/revontuli-embedded-ui-demo/compare/"><img src="https://raw.githubusercontent.com/sandeepariyar/revontuli-embedded-ui-demo/main/docs/comparison-home.png" alt="Revontuli Home in the original web design and LVGL side by side" width="100%"/></a>
