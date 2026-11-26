@@ -26,6 +26,17 @@ Design engineer who takes interfaces from concept and Figma to production code: 
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://sandeep-merchant-signal.pages.dev/"><img src="https://raw.githubusercontent.com/sandeepariyar/MERCHANT-SIGNAL-Merchant-Operations-Platform/main/public/showcase/overview.jpg" alt="MERCHANT SIGNAL React operations dashboard with merchant health, incident queue and recovery controls" width="100%"/></a>
+<h3>MERCHANT SIGNAL · Merchant Operations Resolution Studio</h3>
+<p>A complete interactive React and TypeScript operations workspace. Simulate a POS outage, take incident ownership, leave support notes, restore the integration, replay queued orders and inspect an event-driven order journey and audit trail. The public Cloudflare demo saves actions locally in your browser; the repository also includes the private Worker/D1 backend implementation and automated tests.</p>
+<p><strong>React 19 · TypeScript · Cloudflare Pages / Workers · D1 · State-machine workflows · Design systems</strong></p>
+<p><a href="https://sandeep-merchant-signal.pages.dev/"><img src="assets/demo-button.svg" alt="Launch MERCHANT SIGNAL live demo" width="204"/></a></p>
+<p><a href="https://sandeep-merchant-signal.pages.dev/"><strong>▶ Launch live application</strong></a> · <a href="https://sandeep-merchant-signal.pages.dev/design-system">Interactive design system</a> · <a href="https://github.com/sandeepariyar/MERCHANT-SIGNAL-Merchant-Operations-Platform">Source and architecture</a></p>
+<p><sub>Independent recruiting concept using fictional merchants and orders; not affiliated with Wolt. Public demo has no server-side writes.</sub></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://fieldtrace-studio.pages.dev/"><img src="https://raw.githubusercontent.com/sandeepariyar/FIELDTRACE-Intelligent-Design-System-Studio/main/assets/preview/fieldtrace-studio-layout.svg" alt="FIELDTRACE intelligent design-system Studio layout illustration, not a browser screenshot" width="100%"/></a>
 <h3>FIELDTRACE · Intelligent Design System Studio</h3>
 <p>An independent, working exploration of how a design system can help engineers make UX decisions. Includes explainable rule-based pattern guidance, live component specimens, semantic light/dark tokens, and a device-to-cloud state lab that keeps test outcome, transfer and data freshness separate.</p>
